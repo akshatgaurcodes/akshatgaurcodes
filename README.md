@@ -60,15 +60,6 @@ I build reliable web applications and backend systems with a strong focus on cle
 | [MERN Todo](https://github.com/Akshat87553/assigned-mern-todo) | CRUD flows and end-to-end MERN development | MongoDB, Express, React, Node.js |
 | [PrimeReact Table App](https://github.com/Akshat87553/primereact-table-app) | Data-table UI, filtering, and frontend component design | React, PrimeReact |
 
-## GitHub activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Akshat87553&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Akshat's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshat87553&layout=compact&hide_border=true&theme=transparent" alt="Akshat's most used languages" />
-
-</div>
-
 ---
 
 <div align="center">
