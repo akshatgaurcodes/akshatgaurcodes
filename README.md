@@ -6,9 +6,6 @@
 
 I build reliable web applications and backend systems with a strong focus on clean architecture, practical problem-solving, and software quality.
 
-[![Profile Views](https://komarev.com/ghpvc/?username=Akshat87553&style=flat-square&color=0969da)](https://github.com/Akshat87553)
-[![GitHub followers](https://img.shields.io/github/followers/Akshat87553?style=flat-square&logo=github&label=Followers)](https://github.com/Akshat87553?tab=followers)
-
 </div>
 
 ## About me
