@@ -10,7 +10,6 @@ I build backend services, REST APIs and database-backed features, and I care abo
 
 ## About me
 
-- 💼 **Software Developer at CloudFX**: full-time for 6 months after a 3-month internship, building **TechSaverFX**, a multi-cloud (AWS, Azure, GCP) cost-management platform, with **Spring Boot, React and TypeScript**
 - 🐍 Building REST APIs in **Python with Django and Django REST Framework** on **PostgreSQL**
 - 🔧 Day to day: API design, server-side pagination and CSV exports, fixing production API errors, audit logging, and shipping through pull requests and code reviews
 - 🧪 Testing mindset: pytest suites, CI on every push, and reproducing edge cases before fixing them
